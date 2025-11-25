@@ -1,0 +1,12 @@
+CARRERA: Diseño Multimedia
+MATERIA: Diseño y Programación Web I
+AÑO: 2025
+CUATRIMESTRE: 4to
+COMISIÓN: DMN3AV
+TURNO: Noche
+INTEGRANTES:
+  - Apellido: Romano
+    Nombre: Ezequiel
+DOCENTE: Rubio Antonio Gabriel 
+CARÁCTER DE ENTREGA: Primer parcial
+URL: [https://ezequielromano-davinci.github.io/Parcial1/]

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmic Motion – Agencia Multimedial</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Bootstrap (solo para hover de pastillas opcional) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fuente -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- p5.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+</head>
+
+<body>
+
+<div class="fullscreen">
+
+  <!-- IZQUIERDA: CANVAS -->
+  <section id="left-panel">
+    <div id="canvas-container"></div>
+  </section>
+
+  <!-- DERECHA: CONTENIDO -->
+  <section id="right-panel">
+
+    <header class="header-flex">
+      <h1>Cosmic Motion</h1>
+      <img src="assets/logo.png" alt="Logo Cosmic Motion" class="logo">
+      <p class="lead">Agencia multimedial especializada en experiencias visuales cósmicas</p>
+      <p class="canvas-desc">Observa nuestra esfera cósmica interactiva, con rotación automática y textura espacial que puedes girar con el mouse.</p>
+    </header>
+
+    <!-- PASTILLAS -->
+    <div class="pill-group">
+
+      <div class="pill hover-scale">
+        <img src="assets/icon1.png" alt="Diseño Digital">
+        <div class="pill-text">
+          <h3>Diseño Digital</h3>
+          <p class="pill-desc">Creación de identidades visuales modernas inspiradas en estética futurista y espacial.</p>
+        </div>
+      </div>
+
+      <div class="pill hover-scale">
+        <img src="assets/icon2.png" alt="Animación 3D">
+        <div class="pill-text">
+          <h3>Animación 3D</h3>
+          <p class="pill-desc">Modelado y animación de objetos y escenas con enfoque cinematográfico.</p>
+        </div>
+      </div>
+
+      <div class="pill hover-scale">
+        <img src="assets/icon3.png" alt="Experiencias Interactivas">
+        <div class="pill-text">
+          <h3>Experiencias Interactivas</h3>
+          <p class="pill-desc">Interfaces y entornos que reaccionan dinámicamente al usuario.</p>
+        </div>
+      </div>
+
+      <div class="pill hover-scale">
+        <img src="assets/icon4.png" alt="Identidad Espacial">
+        <div class="pill-text">
+          <h3>Identidad Espacial</h3>
+          <p class="pill-desc">Construcción de mundos visuales basados en conceptos astronómicos.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- INTEGRANTE -->
+    <div class="integrantes">
+      <div class="integrante-flex">
+        <div class="integrante-text">
+          <h2>Integrante</h2>
+          <p>Romano Ezequiel</p>
+        </div>
+        <div class="integrante-img">
+          <img src="assets/romano.jpg" alt="Romano Ezequiel">
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <strong>Carrera:</strong> Diseño Multimedia — 
+      <strong>Materia:</strong> Diseño y Programación Web I — 
+      <strong>Año:</strong> 2025 —  
+      <strong>Comisión:</strong> DMN3AV — 
+      <strong>Turno:</strong> Noche
+    </footer>
+
+  </section>
+
+</div>
+
+<script src="sketch.js"></script>
+</body>
+</html>

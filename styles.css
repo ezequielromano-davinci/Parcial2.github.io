@@ -1,0 +1,161 @@
+:root {
+  --bg: #0a0c15;
+  --card: #101425;
+  --accent: #ffd43b;
+  --muted: #a5b4fc;
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #1e1b4b, #0a0c15 80%);
+  color: #f1f5f9;
+}
+
+/* Layout general 50/50 */
+.fullscreen {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* PANEL IZQUIERDO (CANVAS) */
+#left-panel {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#canvas-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* PANEL DERECHO */
+#right-panel {
+  width: 50%;
+  height: 100%;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* HEADER CON LOGO */
+.header-flex {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.header-flex h1 {
+  font-size: 2rem;
+  color: var(--accent);
+}
+
+.header-flex .logo {
+  height: 50px;
+  width: auto;
+}
+
+.header-flex .lead {
+  flex-basis: 100%;
+  margin-top: 6px;
+  color: var(--muted);
+}
+
+.header-flex .canvas-desc {
+  flex-basis: 100%;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Pastillas */
+.pill-group {
+  display: grid;
+  gap: 18px;
+}
+
+.pill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--card);
+  padding: 14px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(2,6,23,0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pill img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.pill-text h3 {
+  margin-bottom: 6px;
+  color: var(--accent);
+}
+
+.pill-text .pill-desc {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Hover animación */
+.hover-scale:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 24px rgba(2,6,23,0.8);
+}
+
+/* Integrante con foto */
+.integrantes {
+  background: rgba(255,255,255,0.05);
+  padding: 14px;
+  border-radius: 12px;
+}
+
+.integrante-flex {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.integrante-text h2 {
+  color:#f1f5f9;
+  margin-bottom: 6px;
+}
+
+.integrante-text p {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.integrante-img img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Footer */
+footer {
+  padding-top: 10px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.85rem;
+  color: #ccc;
+}
